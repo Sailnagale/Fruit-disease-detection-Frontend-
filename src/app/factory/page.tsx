@@ -100,7 +100,7 @@ export default function FactoryDemoPage() {
         formData.append("file", currentItem.file);
         
         try {
-          const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://fruit-disease-detection-backend.onrender.com";
+          const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
           const res = await fetch(`${API_URL}/predict`, {
             method: "POST",
             body: formData,
