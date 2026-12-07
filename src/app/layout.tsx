@@ -6,8 +6,8 @@ import { Navbar } from "@/components/Navbar";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "GUAVA AI - Agricultural Disease Detection",
-  description: "AI-powered guava health analysis for Anthracnose and Fruit Fly detection.",
+  title: "GUAVA AI - YOLO11n Defect Detection & Grading",
+  description: "AI-powered guava defect detection for Fruit Rot and Mechanical Damage with 3-class grading.",
 };
 
 export default function RootLayout({
